@@ -20,7 +20,7 @@
     "webpack": "^4.29.6"
   },
   "dependencies": {
-    "html-minifier": "^3.5.7",
+    "html-minifier": "^5.0.1",
     "mustache": "^3.0.1"
   },
   "devDependencies": {
